@@ -1,0 +1,7 @@
+# Build outputs
+backend/target/
+frontend/node_modules/
+frontend/dist/
+.env
+.DS_Store
+Thumbs.db
